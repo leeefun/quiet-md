@@ -61,7 +61,7 @@ impl Workspace {
                 }))
         };
         let right = div().relative().flex_none().flex().items_center().gap(px(crate::app::HEADER_ACTIONS_GAP))
-            .child(primary).child(display).child(search).child(more).child(self.folder_page.track("tb-right"));
+            .child(display).child(primary).child(search).child(more).child(self.folder_page.track("tb-right"));
         crate::trash::page_header_with(self, left, 18., cx).child(div().w(px(16.)).flex_none()).child(right).into_any_element()
     }
 
